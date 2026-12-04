@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Pagina-1" id="unirent-er">
-    <mxGraphModel dx="3650" dy="1893" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="1481" dy="768" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -507,9 +507,15 @@
         <mxCell id="uPTW2d9ufW98TcxjzvKw-13" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="parcheggio-mezzo" vertex="1">
           <mxGeometry height="70" width="203" x="1568.5" y="1067" as="geometry" />
         </mxCell>
-        <mxCell id="uPTW2d9ufW98TcxjzvKw-33" edge="1" parent="1" source="uPTW2d9ufW98TcxjzvKw-18" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=oval;endFill=1;exitX=0.995;exitY=0.333;exitDx=0;exitDy=0;exitPerimeter=0;">
+        <mxCell id="uPTW2d9ufW98TcxjzvKw-33" edge="1" parent="1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=oval;endFill=1;exitX=0.995;exitY=0.333;exitDx=0;exitDy=0;exitPerimeter=0;">
           <mxGeometry relative="1" x="-0.2857" as="geometry">
-            <mxPoint x="1750" y="1431.98" as="targetPoint" />
+            <mxPoint x="1729.9999999999995" y="1417.98" as="sourcePoint" />
+            <mxPoint x="1750.6" y="1417.98" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uPTW2d9ufW98TcxjzvKw-76" edge="1" parent="1" source="uPTW2d9ufW98TcxjzvKw-18" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=oval;endFill=0;exitX=1.006;exitY=0.926;exitDx=0;exitDy=0;exitPerimeter=0;">
+          <mxGeometry relative="1" x="-0.119" as="geometry">
+            <mxPoint x="1750" y="1477" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="uPTW2d9ufW98TcxjzvKw-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="CATEGORIA MEZZO" vertex="1">
@@ -565,7 +571,7 @@
           <mxGeometry height="24" width="50" x="1660" y="1026" as="geometry" />
         </mxCell>
         <mxCell id="uPTW2d9ufW98TcxjzvKw-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="CodCategoria" vertex="1">
-          <mxGeometry height="24" width="50" x="1771.5" y="1418" as="geometry" />
+          <mxGeometry height="24" width="50" x="1772.1" y="1404" as="geometry" />
         </mxCell>
         <mxCell id="uPTW2d9ufW98TcxjzvKw-35" edge="1" parent="1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=oval;endFill=1;exitX=0.995;exitY=0.333;exitDx=0;exitDy=0;exitPerimeter=0;">
           <mxGeometry relative="1" x="-0.2857" as="geometry">
@@ -642,7 +648,7 @@
         <mxCell id="uPTW2d9ufW98TcxjzvKw-69" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="(0,1)" vertex="1">
           <mxGeometry height="24" width="50" x="1800" y="1236" as="geometry" />
         </mxCell>
-        <mxCell id="uPTW2d9ufW98TcxjzvKw-70" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=12;fillColor=#fff2cc;strokeColor=#000000;align=left;spacingLeft=6;" value="La stazione di &lt;code dir=&quot;ltr&quot;&gt;partenza&lt;/code&gt; di un noleggio coincide con quella del parcheggio che si chiude all&#39;inizio del noleggio" vertex="1">
+        <mxCell id="uPTW2d9ufW98TcxjzvKw-70" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=12;fillColor=#fff2cc;strokeColor=#000000;align=left;spacingLeft=6;" value="La stazione di &lt;code dir=&quot;ltr&quot;&gt;partenza&lt;/code&gt; di un noleggio coincide con quella del parcheggio che si chiude all&#39;inizio del noleggio&amp;nbsp; (RIDONDANZA)" vertex="1">
           <mxGeometry height="60" width="300" x="1840" y="834" as="geometry" />
         </mxCell>
         <mxCell id="uPTW2d9ufW98TcxjzvKw-71" edge="1" parent="1" source="uPTW2d9ufW98TcxjzvKw-70" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;">
@@ -650,6 +656,27 @@
             <mxPoint x="1950" y="930" as="sourcePoint" />
             <mxPoint x="1720" y="960" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="uPTW2d9ufW98TcxjzvKw-72" edge="1" parent="1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=oval;endFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" x="-0.2381" as="geometry">
+            <mxPoint x="1730.6" y="1436.78" as="sourcePoint" />
+            <mxPoint x="1750.6" y="1436.78" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uPTW2d9ufW98TcxjzvKw-73" edge="1" parent="1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=oval;endFill=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" x="-0.1001" as="geometry">
+            <mxPoint x="1730.6" y="1451.78" as="sourcePoint" />
+            <mxPoint x="1750.6" y="1452" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uPTW2d9ufW98TcxjzvKw-74" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Nome" vertex="1">
+          <mxGeometry height="24" width="50" x="1754.6" y="1424.78" as="geometry" />
+        </mxCell>
+        <mxCell id="uPTW2d9ufW98TcxjzvKw-75" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="TariffaMinuto" vertex="1">
+          <mxGeometry height="24" width="50" x="1772.1" y="1446" as="geometry" />
+        </mxCell>
+        <mxCell id="uPTW2d9ufW98TcxjzvKw-79" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Elettrico&amp;nbsp;" vertex="1">
+          <mxGeometry height="24" width="50" x="1760" y="1466" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
